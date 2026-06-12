@@ -1,0 +1,12 @@
+# Ignorar carpetas de compilación de Maven
+target/
+
+# Ignorar archivos temporales y configuraciones de Eclipse
+.settings/
+.project
+.classpath
+.factorypath
+
+# Ignorar archivos del sistema
+.DS_Store
+Thumbs.db
